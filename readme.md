@@ -1,6 +1,6 @@
 # Delfa Launcher
 
-Edição modificada e personalizada para Android focada no tema Creeper, com opções de download em **ARM64** e **Universal**.
+Edição modificada e personalizada para Android focada no tema do Minecraft Launcher, com opções de download em **ARM64** e **Universal**.
 
 ## Tela Inicial
 
